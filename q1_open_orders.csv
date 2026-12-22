@@ -1,0 +1,30 @@
+so_id,so_number,lpo_number,customer_name,department,order_date,status,total_amount
+79,SO-1079,LPO-2022,Oasis Chemicals,Finance,2026-07-22,Open,116012.81
+82,SO-1082,LPO-2012,Al Reem Logistics,Production,2026-10-13,Open,109945.77
+22,SO-1022,LPO-2030,Al Futtaim Trading,Sales,2026-10-19,Open,82027.95
+27,SO-1027,LPO-2085,Emirates Manufacturing,Warehouse,2026-04-12,Open,78760.32
+85,SO-1085,LPO-2069,Gulf Steel LLC,Production,2025-05-31,Open,78187.74
+24,SO-1024,LPO-2078,Oasis Chemicals,Finance,2026-10-06,Open,77990.32
+93,SO-1093,,Zayed Auto Parts,Sales,2026-05-14,Open,76497.95
+14,SO-1014,LPO-2047,Union Plastics,Warehouse,2025-02-04,Open,75176.93
+7,SO-1007,LPO-2092,Emirates Manufacturing,Sales,2025-09-22,Open,73591.79
+96,SO-1096,,Falcon Metals,Sales,2026-08-24,Open,67632.95
+38,SO-1038,LPO-2083,Zayed Auto Parts,Warehouse,2026-06-11,Open,67089.51
+57,SO-1057,LPO-2065,Desert Rose Foods,Warehouse,2026-10-01,Open,64967.34
+67,SO-1067,LPO-2024,Al Noor Textiles,Production,2025-06-21,Open,64649.9
+59,SO-1059,LPO-2093,Gulf Steel LLC,Warehouse,2025-02-28,Open,64494.45
+41,SO-1041,LPO-2075,Emirates Manufacturing,Warehouse,2025-03-04,Open,63234.08
+86,SO-1086,,Emirates Manufacturing,Procurement,2026-03-08,Open,58150.93
+98,SO-1098,,Al Futtaim Trading,Warehouse,2026-04-16,Open,50709.74
+83,SO-1083,LPO-2028,Gulf Steel LLC,Warehouse,2026-07-13,Open,49097.7
+39,SO-1039,LPO-2051,Al Futtaim Trading,Production,2025-12-31,Open,48927.76
+63,SO-1063,LPO-2081,Al Noor Textiles,Finance,2025-09-14,Open,44646.15
+61,SO-1061,LPO-2011,Gulf Steel LLC,Production,2025-12-20,Open,42603.93
+47,SO-1047,LPO-2036,Al Reem Logistics,Sales,2025-05-13,Open,35081.7
+30,SO-1030,LPO-2018,Desert Rose Foods,Warehouse,2025-04-19,Open,32356.67
+12,SO-1012,LPO-2031,Al Noor Textiles,Procurement,2026-10-16,Open,4083.36
+90,SO-1090,,Emirates Manufacturing,Procurement,2026-03-14,Open,4083.24
+62,SO-1062,LPO-2087,Emirates Manufacturing,Procurement,2025-08-03,Open,3652.7
+73,SO-1073,LPO-2086,Zayed Auto Parts,Warehouse,2025-06-18,Open,2751.27
+8,SO-1008,LPO-2027,Falcon Metals,Sales,2026-11-05,Open,992.29
+91,SO-1091,,Gulf Steel LLC,Sales,2026-04-29,Open,430.92

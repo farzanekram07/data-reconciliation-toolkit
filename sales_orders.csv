@@ -1,0 +1,101 @@
+so_id,so_number,lpo_number,customer_name,department,order_date,status,total_amount
+7,SO-1007,LPO-2092,Emirates Manufacturing,Sales,2025-09-22,Open,73591.79
+22,SO-1022,LPO-2030,Al Futtaim Trading,Sales,2026-10-19,Open,82027.95
+35,SO-1035,LPO-2058,Gulf Steel LLC,Production,2025-01-17,Pending,8566.25
+71,SO-1071,LPO-2088,Zayed Auto Parts,Finance,2026-03-06,Closed,154584.8
+50,SO-1050,LPO-2006,Union Plastics,Warehouse,2025-10-29,Closed,50357.58
+59,SO-1059,LPO-2093,Gulf Steel LLC,Warehouse,2025-02-28,Open,64494.45
+40,SO-1040,LPO-2048,Gulf Steel LLC,Finance,2025-10-08,Cancelled,48497.08
+91,SO-1091,,Gulf Steel LLC,Sales,2026-04-29,Open,430.92
+95,SO-1095,,Zayed Auto Parts,Procurement,2025-06-04,Pending,139712.15
+96,SO-1096,,Falcon Metals,Sales,2026-08-24,Open,67632.95
+10,SO-1010,LPO-2049,Al Noor Textiles,Sales,2025-11-06,Pending,23338.25
+80,SO-1080,LPO-2037,Desert Rose Foods,Warehouse,2025-12-08,Pending,14828.13
+43,SO-1043,LPO-2023,Emirates Manufacturing,Finance,2026-08-18,Pending,23253.49
+23,SO-1023,LPO-2005,Zayed Auto Parts,Warehouse,2026-03-19,Pending,67797.69
+19,SO-1019,LPO-2076,Falcon Metals,Procurement,2025-09-06,Cancelled,33548.0
+51,SO-1051,LPO-2050,Falcon Metals,Warehouse,2025-12-30,Closed,59462.92
+70,SO-1070,LPO-2063,Emirates Manufacturing,Production,2025-03-22,Cancelled,13647.2
+52,SO-1052,LPO-2041,Al Reem Logistics,Finance,2026-01-21,Pending,2010.84
+93,SO-1093,,Zayed Auto Parts,Sales,2026-05-14,Open,76497.95
+84,SO-1084,LPO-2073,Union Plastics,Procurement,2025-07-14,Cancelled,68831.97
+74,SO-1074,LPO-2095,Union Plastics,Production,2026-05-25,Pending,66988.97
+66,SO-1066,LPO-2064,Al Futtaim Trading,Sales,2025-08-02,Cancelled,58322.02
+87,SO-1087,,Al Reem Logistics,Finance,2025-11-06,Closed,3827.61
+54,SO-1054,LPO-2062,Union Plastics,Warehouse,2025-01-03,Pending,5579.44
+75,SO-1075,LPO-2026,Oasis Chemicals,Procurement,2025-07-04,Pending,6238.0
+1,SO-1001,LPO-2016,Falcon Metals,Warehouse,2026-10-21,Closed,120459.33
+18,SO-1018,LPO-2082,Gulf Steel LLC,Finance,2026-09-11,Cancelled,102600.09
+31,SO-1031,LPO-2029,Desert Rose Foods,Finance,2026-07-11,Closed,23365.86
+53,SO-1053,LPO-2008,Emirates Manufacturing,Warehouse,2026-11-27,Closed,25822.38
+9,SO-1009,LPO-2003,Al Noor Textiles,Sales,2026-01-29,Closed,124739.56
+61,SO-1061,LPO-2011,Gulf Steel LLC,Production,2025-12-20,Open,42603.93
+38,SO-1038,LPO-2083,Zayed Auto Parts,Warehouse,2026-06-11,Open,67089.51
+42,SO-1042,LPO-2046,Desert Rose Foods,Procurement,2026-03-05,Cancelled,99920.35
+16,SO-1016,LPO-2043,Al Noor Textiles,Production,2026-10-10,Pending,82127.03
+57,SO-1057,LPO-2065,Desert Rose Foods,Warehouse,2026-10-01,Open,64967.34
+92,SO-1092,,Emirates Manufacturing,Procurement,2025-10-28,Cancelled,36834.48
+29,SO-1029,LPO-2033,Union Plastics,Finance,2025-01-11,Cancelled,78632.36
+12,SO-1012,LPO-2031,Al Noor Textiles,Procurement,2026-10-16,Open,4083.36
+49,SO-1049,LPO-2055,Desert Rose Foods,Sales,2025-12-28,Cancelled,112608.85
+68,SO-1068,LPO-2070,Union Plastics,Production,2026-10-14,Pending,54913.96
+47,SO-1047,LPO-2036,Al Reem Logistics,Sales,2025-05-13,Open,35081.7
+15,SO-1015,LPO-2035,Emirates Manufacturing,Warehouse,2026-03-24,Closed,70798.45
+37,SO-1037,LPO-2002,Zayed Auto Parts,Warehouse,2025-08-04,Closed,97423.09
+21,SO-1021,LPO-2066,Falcon Metals,Sales,2026-11-15,Closed,47776.16
+69,SO-1069,LPO-2089,Emirates Manufacturing,Sales,2026-05-22,Closed,48695.51
+62,SO-1062,LPO-2087,Emirates Manufacturing,Procurement,2025-08-03,Open,3652.7
+72,SO-1072,LPO-2077,Zayed Auto Parts,Procurement,2026-05-11,Cancelled,17583.13
+8,SO-1008,LPO-2027,Falcon Metals,Sales,2026-11-05,Open,992.29
+65,SO-1065,LPO-2071,Al Futtaim Trading,Sales,2026-04-08,Pending,49909.39
+90,SO-1090,,Emirates Manufacturing,Procurement,2026-03-14,Open,4083.24
+39,SO-1039,LPO-2051,Al Futtaim Trading,Production,2025-12-31,Open,48927.76
+85,SO-1085,LPO-2069,Gulf Steel LLC,Production,2025-05-31,Open,78187.74
+100,SO-1100,,Zayed Auto Parts,Finance,2026-02-17,Closed,26983.14
+30,SO-1030,LPO-2018,Desert Rose Foods,Warehouse,2025-04-19,Open,32356.67
+46,SO-1046,LPO-2084,Gulf Steel LLC,Warehouse,2026-04-19,Closed,38014.24
+56,SO-1056,LPO-2015,Al Noor Textiles,Finance,2026-05-07,Cancelled,108700.12
+98,SO-1098,,Al Futtaim Trading,Warehouse,2026-04-16,Open,50709.74
+89,SO-1089,,Zayed Auto Parts,Sales,2026-05-02,Cancelled,48827.24
+83,SO-1083,LPO-2028,Gulf Steel LLC,Warehouse,2026-07-13,Open,49097.7
+88,SO-1088,,Falcon Metals,Production,2026-02-19,Cancelled,75984.15
+2,SO-1002,LPO-2042,Al Reem Logistics,Production,2025-07-16,Pending,50691.49
+99,SO-1099,,Al Reem Logistics,Production,2025-07-26,Closed,46310.61
+25,SO-1025,LPO-2059,Falcon Metals,Warehouse,2025-09-06,Cancelled,87780.25
+24,SO-1024,LPO-2078,Oasis Chemicals,Finance,2026-10-06,Open,77990.32
+26,SO-1026,LPO-2044,Al Futtaim Trading,Sales,2025-09-14,Cancelled,65586.38
+44,SO-1044,LPO-2021,Oasis Chemicals,Procurement,2025-08-18,Pending,68488.48
+94,SO-1094,,Emirates Manufacturing,Warehouse,2026-05-04,Cancelled,22243.37
+33,SO-1033,LPO-2017,Al Futtaim Trading,Procurement,2026-08-12,Cancelled,11094.44
+17,SO-1017,LPO-2054,Oasis Chemicals,Warehouse,2025-01-23,Closed,89830.39
+58,SO-1058,LPO-2014,Union Plastics,Finance,2025-06-06,Pending,57109.92
+82,SO-1082,LPO-2012,Al Reem Logistics,Production,2026-10-13,Open,109945.77
+55,SO-1055,LPO-2032,Union Plastics,Finance,2025-09-08,Pending,5767.59
+86,SO-1086,,Emirates Manufacturing,Procurement,2026-03-08,Open,58150.93
+34,SO-1034,LPO-2020,Emirates Manufacturing,Production,2025-07-29,Cancelled,48022.14
+28,SO-1028,LPO-2039,Oasis Chemicals,Production,2026-02-24,Closed,2199.4
+79,SO-1079,LPO-2022,Oasis Chemicals,Finance,2026-07-22,Open,116012.81
+76,SO-1076,LPO-2068,Zayed Auto Parts,Finance,2025-04-07,Cancelled,30745.6
+63,SO-1063,LPO-2081,Al Noor Textiles,Finance,2025-09-14,Open,44646.15
+73,SO-1073,LPO-2086,Zayed Auto Parts,Warehouse,2025-06-18,Open,2751.27
+27,SO-1027,LPO-2085,Emirates Manufacturing,Warehouse,2026-04-12,Open,78760.32
+5,SO-1005,LPO-2079,Gulf Steel LLC,Production,2026-06-19,Pending,51928.48
+13,SO-1013,LPO-2025,Al Futtaim Trading,Finance,2025-07-31,Cancelled,46868.81
+3,SO-1003,LPO-2072,Gulf Steel LLC,Finance,2026-09-25,Closed,12669.55
+78,SO-1078,LPO-2091,Al Reem Logistics,Finance,2026-05-01,Closed,96471.99
+67,SO-1067,LPO-2024,Al Noor Textiles,Production,2025-06-21,Open,64649.9
+36,SO-1036,LPO-2090,Al Reem Logistics,Production,2025-12-18,Cancelled,56745.67
+45,SO-1045,LPO-2052,Al Reem Logistics,Warehouse,2026-06-24,Closed,90506.91
+4,SO-1004,LPO-2060,Union Plastics,Sales,2025-09-11,Pending,169092.95
+77,SO-1077,LPO-2001,Al Noor Textiles,Procurement,2025-08-07,Cancelled,51622.74
+41,SO-1041,LPO-2075,Emirates Manufacturing,Warehouse,2025-03-04,Open,63234.08
+20,SO-1020,LPO-2040,Union Plastics,Production,2026-08-25,Cancelled,78379.07
+11,SO-1011,LPO-2009,Al Reem Logistics,Warehouse,2025-10-08,Closed,21700.2
+60,SO-1060,LPO-2019,Emirates Manufacturing,Production,2025-11-29,Closed,62560.73
+81,SO-1081,LPO-2074,Desert Rose Foods,Procurement,2025-12-05,Closed,26916.38
+97,SO-1097,,Gulf Steel LLC,Production,2026-07-21,Cancelled,49879.32
+14,SO-1014,LPO-2047,Union Plastics,Warehouse,2025-02-04,Open,75176.93
+48,SO-1048,LPO-2057,Oasis Chemicals,Sales,2026-04-26,Closed,111385.87
+64,SO-1064,LPO-2034,Gulf Steel LLC,Production,2025-05-27,Closed,35026.16
+6,SO-1006,LPO-2010,Emirates Manufacturing,Sales,2025-08-30,Pending,85654.05
+32,SO-1032,LPO-2038,Al Reem Logistics,Sales,2025-07-24,Pending,51226.83

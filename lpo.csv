@@ -1,0 +1,96 @@
+lpo_id,lpo_number,customer_name,project_name,lpo_date,file_type,total_amount
+1,LPO-2001,Al Noor Textiles,Line 3 Upgrade,2026-02-09,pdf,51142.74
+2,LPO-2002,Zayed Auto Parts,Warehouse Expansion,2026-08-14,pdf,97423.09
+3,LPO-2003,Al Noor Textiles,Warehouse Expansion,2026-07-15,pdf,124739.56
+4,LPO-2004,Al Reem Logistics,Export Batch,2025-12-18,pdf,106798.96
+5,LPO-2005,Zayed Auto Parts,Export Batch,2026-08-17,pdf,67797.69
+6,LPO-2006,Union Plastics,New Product Launch,2026-01-31,pdf,50357.58
+7,LPO-2007,Emirates Manufacturing,Facility Fit-out,2026-03-17,pdf,39200.6
+8,LPO-2008,Emirates Manufacturing,Export Batch,2026-07-02,scan_no_ocr,25822.38
+9,LPO-2009,Al Reem Logistics,Export Batch,2026-02-12,scan_no_ocr,21700.2
+10,LPO-2010,Emirates Manufacturing,Maintenance Contract,2025-04-14,pdf,85654.05
+11,LPO-2011,Gulf Steel LLC,Warehouse Expansion,2026-05-15,pdf,42603.93
+12,LPO-2012,Al Reem Logistics,Annual Supply,2025-05-31,pdf,109495.77
+13,LPO-2013,Falcon Metals,New Product Launch,2025-08-21,pdf,30789.25
+14,LPO-2014,Union Plastics,Line 3 Upgrade,2026-09-12,pdf,57109.92
+15,LPO-2015,Al Noor Textiles,Line 3 Upgrade,2026-05-10,scan_no_ocr,108700.12
+16,LPO-2016,Falcon Metals,Export Batch,2026-02-16,pdf,120459.33
+17,LPO-2017,Al Futtaim Trading,Warehouse Expansion,2026-10-28,pdf,11094.44
+18,LPO-2018,Desert Rose Foods,Warehouse Expansion,2025-09-15,pdf,32356.67
+19,LPO-2019,Emirates Manufacturing,Warehouse Expansion,2025-12-29,pdf,62560.73
+20,LPO-2020,Emirates Manufacturing,Line 3 Upgrade,2026-04-30,pdf,48022.14
+21,LPO-2021,Oasis Chemicals,Annual Supply,2026-09-20,pdf,68488.48
+22,LPO-2022,Oasis Chemicals,Annual Supply,2025-03-16,pdf,112355.29
+23,LPO-2023,Emirates Manufacturing,New Product Launch,2025-08-18,pdf,23253.49
+24,LPO-2024,Al Noor Textiles,Warehouse Expansion,2025-12-13,pdf,64649.9
+25,LPO-2025,Al Futtaim Trading,Facility Fit-out,2025-07-05,scan_no_ocr,46868.81
+26,LPO-2026,Oasis Chemicals,New Product Launch,2025-12-01,pdf,3119.0
+27,LPO-2027,Falcon Metals,Warehouse Expansion,2025-10-03,pdf,992.29
+28,LPO-2028,Gulf Steel LLC,Annual Supply,2025-05-05,pdf,41313.54
+29,LPO-2029,Desert Rose Foods,Annual Supply,2026-10-06,pdf,23365.86
+30,LPO-2030,Al Futtaim Trading,Warehouse Expansion,2026-06-02,pdf,82027.95
+31,LPO-2031,Al Noor Textiles,Line 3 Upgrade,2026-10-14,scan_no_ocr,4083.36
+32,LPO-2032,Union Plastics,Export Batch,2025-06-17,scan_no_ocr,5767.59
+33,LPO-2033,Union Plastics,Maintenance Contract,2025-09-06,pdf,78632.36
+34,LPO-2034,Gulf Steel LLC,Export Batch,2025-10-13,scan_no_ocr,35026.16
+35,LPO-2035,Emirates Manufacturing,New Product Launch,2026-09-03,scan_no_ocr,70798.45
+36,LPO-2036,Al Reem Logistics,Line 3 Upgrade,2026-06-21,scan_no_ocr,35081.7
+37,LPO-2037,Desert Rose Foods,Export Batch,2025-09-28,scan_no_ocr,8237.85
+38,LPO-2038,Al Reem Logistics,Warehouse Expansion,2026-11-07,pdf,51226.83
+39,LPO-2039,Oasis Chemicals,New Product Launch,2025-10-22,pdf,2199.4
+40,LPO-2040,Union Plastics,New Product Launch,2025-11-08,pdf,78379.07
+41,LPO-2041,Al Reem Logistics,Line 3 Upgrade,2025-11-16,pdf,2010.84
+42,LPO-2042,Al Reem Logistics,Export Batch,2025-10-03,pdf,50691.49
+43,LPO-2043,Al Noor Textiles,Line 3 Upgrade,2026-05-25,pdf,82127.03
+44,LPO-2044,Al Futtaim Trading,Annual Supply,2025-12-13,pdf,65586.38
+45,LPO-2045,Union Plastics,Facility Fit-out,2025-02-19,pdf,17599.34
+46,LPO-2046,Desert Rose Foods,Facility Fit-out,2026-01-18,scan_no_ocr,99920.35
+47,LPO-2047,Union Plastics,Export Batch,2025-02-20,pdf,75176.93
+48,LPO-2048,Gulf Steel LLC,Line 3 Upgrade,2026-10-21,pdf,48497.08
+49,LPO-2049,Al Noor Textiles,Facility Fit-out,2026-04-06,pdf,23338.25
+50,LPO-2050,Falcon Metals,Export Batch,2026-02-28,pdf,59462.92
+51,LPO-2051,Al Futtaim Trading,Line 3 Upgrade,2025-02-03,pdf,48927.76
+52,LPO-2052,Al Reem Logistics,New Product Launch,2025-04-22,pdf,90506.91
+53,LPO-2053,Union Plastics,Maintenance Contract,2026-08-20,pdf,14423.03
+54,LPO-2054,Oasis Chemicals,Annual Supply,2025-11-20,pdf,89830.39
+55,LPO-2055,Desert Rose Foods,Export Batch,2025-02-04,pdf,112608.85
+56,LPO-2056,Gulf Steel LLC,Maintenance Contract,2026-05-23,pdf,50866.21
+57,LPO-2057,Oasis Chemicals,New Product Launch,2025-11-18,pdf,111385.87
+58,LPO-2058,Gulf Steel LLC,Annual Supply,2026-03-07,pdf,8566.25
+59,LPO-2059,Falcon Metals,Warehouse Expansion,2025-02-20,pdf,87780.25
+60,LPO-2060,Union Plastics,Line 3 Upgrade,2025-03-06,pdf,169092.95
+61,LPO-2061,Al Futtaim Trading,Facility Fit-out,2025-08-28,pdf,89216.54
+62,LPO-2062,Union Plastics,Export Batch,2026-05-21,scan_no_ocr,5579.44
+63,LPO-2063,Emirates Manufacturing,Maintenance Contract,2025-08-30,pdf,13647.2
+64,LPO-2064,Al Futtaim Trading,Export Batch,2026-07-20,scan_no_ocr,58322.02
+65,LPO-2065,Desert Rose Foods,New Product Launch,2026-07-06,pdf,64967.34
+66,LPO-2066,Falcon Metals,Annual Supply,2025-09-09,scan_no_ocr,47776.16
+67,LPO-2067,Desert Rose Foods,Warehouse Expansion,2026-01-17,pdf,67163.93
+68,LPO-2068,Zayed Auto Parts,New Product Launch,2026-10-30,pdf,36381.6
+69,LPO-2069,Gulf Steel LLC,Line 3 Upgrade,2025-02-02,pdf,78707.74
+70,LPO-2070,Union Plastics,New Product Launch,2025-11-11,pdf,54913.96
+71,LPO-2071,Al Futtaim Trading,Export Batch,2025-06-10,pdf,49909.39
+72,LPO-2072,Gulf Steel LLC,Maintenance Contract,2026-09-30,pdf,12669.55
+73,LPO-2073,Union Plastics,Line 3 Upgrade,2025-02-14,scan_no_ocr,71074.07
+74,LPO-2074,Desert Rose Foods,Facility Fit-out,2026-04-30,pdf,27136.38
+75,LPO-2075,Emirates Manufacturing,Line 3 Upgrade,2025-07-17,pdf,63234.08
+76,LPO-2076,Falcon Metals,Maintenance Contract,2026-04-12,pdf,33548.0
+77,LPO-2077,Zayed Auto Parts,Facility Fit-out,2026-04-15,pdf,13419.31
+78,LPO-2078,Oasis Chemicals,Maintenance Contract,2026-06-07,scan_no_ocr,77990.32
+79,LPO-2079,Gulf Steel LLC,Line 3 Upgrade,2025-05-15,pdf,51928.48
+80,LPO-2080,Emirates Manufacturing,Annual Supply,2026-05-30,scan_no_ocr,63534.4
+81,LPO-2081,Al Noor Textiles,Export Batch,2025-06-22,scan_no_ocr,44646.15
+82,LPO-2082,Gulf Steel LLC,Annual Supply,2026-07-03,scan_no_ocr,102600.09
+83,LPO-2083,Zayed Auto Parts,New Product Launch,2025-11-17,pdf,67089.51
+84,LPO-2084,Gulf Steel LLC,Maintenance Contract,2026-01-01,scan_no_ocr,38014.24
+85,LPO-2085,Emirates Manufacturing,Facility Fit-out,2026-11-13,pdf,78760.32
+86,LPO-2086,Zayed Auto Parts,Maintenance Contract,2026-05-20,pdf,2661.27
+87,LPO-2087,Emirates Manufacturing,Warehouse Expansion,2025-04-18,scan_no_ocr,3652.7
+88,LPO-2088,Zayed Auto Parts,New Product Launch,2026-06-04,pdf,154884.8
+89,LPO-2089,Emirates Manufacturing,Line 3 Upgrade,2025-04-18,pdf,48695.51
+90,LPO-2090,Al Reem Logistics,New Product Launch,2026-03-23,pdf,56745.67
+91,LPO-2091,Al Reem Logistics,Export Batch,2026-04-29,scan_no_ocr,95123.81
+92,LPO-2092,Emirates Manufacturing,Annual Supply,2025-05-26,pdf,73591.79
+93,LPO-2093,Gulf Steel LLC,Line 3 Upgrade,2025-07-30,scan_no_ocr,64494.45
+94,LPO-2094,Union Plastics,Export Batch,2025-04-13,pdf,17461.47
+95,LPO-2095,Union Plastics,Warehouse Expansion,2025-12-26,pdf,67968.97
